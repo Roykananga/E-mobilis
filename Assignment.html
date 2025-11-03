@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy - Taste the World</title>
+
+    <style>
+        /* Universal Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Basic Typography */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+
+        /* Container for main sections */
+        main {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background-color: #A34A28; /* A warm, food-related brown */
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 1.8em;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: block;
+            transition: background-color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #C15B35;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background-color: #FFF0D9; /* Light, creamy background */
+            padding: 60px 40px;
+            text-align: center;
+            margin-bottom: 30px;
+            border-radius: 8px;
+        }
+
+        .hero h2 {
+            font-size: 2.5em;
+            color: #4A4A4A;
+            margin-bottom: 10px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #5AA897; /* A fresh green/teal */
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+
+        .button:hover {
+            background-color: #478D7D;
+        }
+
+        /* --- Featured Section --- */
+        #featured {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .dish-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .dish-image {
+            width: 100%; /* Makes the image take up the full width of the card */
+            max-height: 400px; /* Prevents the image from getting too tall on large screens */
+            object-fit: cover; /* Ensures the image covers the area without stretching */
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+
+        .read-more {
+            color: #A34A28;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .read-more:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #ccc;
+            margin-top: 40px;
+        }
+
+        /* Simple responsiveness for smaller screens */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: 10px;
+                flex-direction: column;
+            }
+
+            nav ul li a {
+                padding: 5px;
+            }
+
+            .hero {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Yummy</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu / Recipes</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h2>Taste the World, One Bite at a Time</h2>
+            <img src="https://th.bing.com/th/id/OSK.e899bf8a7d26673968ecf228e54ec847?w=200&h=126&c=7&rs=1&qlt=80&o=6&cdv=1&dpr=1.5&pid=16.1" alt="Delicious food" style="max-width: 100%; height: auto; margin: 20px 0; border-radius: 8px;">
+            <p>Welcome to our little corner of deliciousness! Explore our seasonal menu or try our latest recipe.</p>
+            <a href="#menu" class="button">View Menu</a>
+        </section>
+
+        <section id="featured">
+            <h3>Featured Dish: Spicy Kimchi Fried Rice</h3>
+            <div class="dish-card">
+                <img src="kimchi-fried-rice.jpg" alt="A steaming bowl of Spicy Kimchi Fried Rice garnished with a fried egg." class="dish-image"> 
+                
+                <p>A perfect blend of savory, spicy, and tangy flavors. Ready in 30 minutes!</p>
+                <a href="#" class="read-more">Get the Recipe</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <h3>Our Philosophy</h3>
+            <p>We believe great food starts with fresh, local ingredients and a passion for flavor.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Yummy. | Follow us on social media!</p>
+    </footer>
+
+</body>
+</html>
